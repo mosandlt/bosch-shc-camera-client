@@ -1,5 +1,12 @@
 # Changelog
 
+## [v0.8.4] - 2026-12-30
+
+Add `live_sessions.LiveSessions`: opens a local live session per camera, runs its
+TLS proxy, renews it while a viewer uses it (session management, up to 60
+minutes) and closes it. Tasks, timers, the TLS context and the token source are
+injected by the caller. No dependency changes.
+
 ## [v0.8.3] - 2026-11-26
 
 The TLS context for cloud requests is built when the module is imported instead of
